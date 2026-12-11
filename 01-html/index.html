@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My First CRM Page</title>
     <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
   </head>
   <body>
     <header>
@@ -22,7 +23,7 @@
           <thead>
             <tr><th>Name</th><th>Email</th><th>Company</th></tr>
           </thead>
-          <tbody>
+          <tbody id="contact-list">
             <tr><td>Priya Shah</td><td>priya@acme.com</td><td>Acme Ltd</td></tr>
             <tr><td>Tom Baker</td><td>tom@globex.co.uk</td><td>Globex</td></tr>
           </tbody>
@@ -31,7 +32,7 @@
 
       <section id="add">
         <h2>Add contact</h2>
-        <form>
+        <form id="contact-form">
           <label for="name">Name</label>
           <input id="name" name="name" type="text" required />
 

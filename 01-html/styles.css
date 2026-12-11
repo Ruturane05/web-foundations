@@ -1,6 +1,6 @@
 /* 1. Variables: define colours once, reuse everywhere (later: per-company branding!) */
 :root {
-  --brand: #059669;
+  --brand: #4f46e5;
   --text: #1f2937;
   --muted: #6b7280;
   --border: #e5e7eb;
